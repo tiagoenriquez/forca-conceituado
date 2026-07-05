@@ -1,0 +1,79 @@
+body {
+  margin: 0px;
+}
+
+a:hover {
+  background-color: rgb(239, 239, 239);
+}
+
+a:active {
+  background-color: rgb(247, 247, 247);
+}
+
+a,
+button,
+h1,
+input,
+label,
+nav,
+p,
+td,
+textarea {
+  font-family: serif;
+  margin: 4px;
+  padding: 4px;
+}
+
+a,
+button,
+input,
+label,
+p,
+textarea {
+  font-size: 16px;
+}
+
+a {
+  color: black;
+  text-decoration: none;
+}
+
+header {
+  background-color: rgb(223, 223, 223);
+}
+
+header,
+main,
+.row,
+.column {
+  display: flex;
+  align-items: center;
+}
+
+header,
+.row {
+  flex-direction: row;
+}
+
+h1 {
+  font-size: 32px;
+}
+
+img {
+  height: 256px;
+  width: auto;
+}
+
+label {
+  width: 64px;
+}
+
+main {
+  min-height: 100vh;
+}
+
+main,
+.column {
+  flex-direction: column;
+  justify-content: center;
+}
