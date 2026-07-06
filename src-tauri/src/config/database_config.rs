@@ -13,7 +13,7 @@ pub fn conectar() -> Result<Connection, Error> {
         path.push("dev");
     }
     std::fs::create_dir_all(&path).expect("Houve erro ao criar diretório para banco de dados.");
-    path.push("database.sqlite3");
+    path.push(".forca-conceituado.sqlite3");
     Connection::open(path.to_string_lossy().to_string())
 }
 
